@@ -1,0 +1,5 @@
+// node json2glb.mjs in.json out.(glb|gltf): plain copy without meshopt for Blender
+import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {MeshoptDecoder} from 'meshoptimizer';import {dequantize} from '@gltf-transform/functions';import {load} from './stats.mjs';import fs from 'fs';
+await MeshoptDecoder.ready;const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);
+const [i,o]=process.argv.slice(2);const d=await load(i);for(const e of d.getRoot().listExtensionsUsed())if(/meshopt|quantization/i.test(e.extensionName))e.dispose();await d.transform(dequantize());
+if(o.endsWith('.glb'))fs.writeFileSync(o,await io.writeBinary(d));else{const {json,resources}=await io.writeJSON(d,{format:0});for(const b of json.buffers||[]){const r=resources[b.uri];if(r)b.uri='data:application/octet-stream;base64,'+Buffer.from(r).toString('base64')}for(const im of json.images||[]){const r=im.uri&&resources[im.uri];if(r)im.uri='data:'+(im.mimeType||'image/png')+';base64,'+Buffer.from(r).toString('base64')}fs.writeFileSync(o,JSON.stringify(json))}

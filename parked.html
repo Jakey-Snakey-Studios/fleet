@@ -1,0 +1,17 @@
+<!doctype html><html><body style="margin:0;background:#16181c">
+<script type="importmap">{"imports":{"three":"../crumple-zone/lib/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const q=new URLSearchParams(location.search),J=await fetch(q.get('f')).then(r=>r.json()),ids=Object.keys(J),TW=320,TH=190,cols=4;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(TW,TH);
+const out=document.createElement('canvas');out.width=TW*cols;out.height=(TH+22)*Math.ceil(ids.length/cols);document.body.appendChild(out);const g=out.getContext('2d');
+const b64=(s,T)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer)};
+const tints=[0x8e1c1c,0x24508c,0xf1f1ef,0x2f5a3c,0xc2b391,0x2a2d33,0xb9bec4,0x8e1c1c];
+ids.forEach((id,n)=>{const D=J[id],S=new THREE.Scene();S.background=new THREE.Color(0x2a2e36);S.add(new THREE.HemisphereLight(0xffffff,0x555555,1.6));const l=new THREE.DirectionalLight(0xffffff,1.6);l.position.set(3,6,4);S.add(l);
+ const gg=new THREE.BufferGeometry();gg.setAttribute('position',new THREE.BufferAttribute(b64(D.p,Float32Array),3));const cu=b64(D.c,Uint8Array);gg.setAttribute('color',new THREE.BufferAttribute(Float32Array.from(cu,x=>x/255),3));
+ const k=b64(D.k,Uint8Array);gg.setAttribute('paint',new THREE.BufferAttribute(Float32Array.from(k),1));gg.setIndex(new THREE.BufferAttribute(b64(D.i,Uint16Array),1));gg.computeVertexNormals();
+ const tc=new THREE.Color(tints[n%tints.length]);gg.setAttribute('itint',new THREE.BufferAttribute(new Float32Array(gg.attributes.position.count*3).map((_,i)=>[tc.r,tc.g,tc.b][i%3]),3));
+ const mt=new THREE.MeshLambertMaterial({vertexColors:true});mt.onBeforeCompile=sh=>{sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute float paint;attribute vec3 itint;').replace('#include <color_vertex>','#include <color_vertex>\nvColor.rgb*=mix(vec3(1.),itint,paint);')};
+ S.add(new THREE.Mesh(gg,mt));const cam=new THREE.PerspectiveCamera(30,TW/TH,.1,100);cam.position.set(6,4,7.5);cam.lookAt(0,.6,0);R.render(S,cam);
+ const x=(n%cols)*TW,y=Math.floor(n/cols)*(TH+22);g.drawImage(R.domElement,x,y+22);g.fillStyle='#e8e8e8';g.font='bold 14px sans-serif';g.fillText(id+'  parked, '+gg.index.count/3+' tris',x+6,y+16)});
+window.done=1;</script></body></html>

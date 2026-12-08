@@ -1,0 +1,19 @@
+<!doctype html><html><body style="margin:0;background:#16181c">
+<script type="importmap">{"imports":{"three":"../crumple-zone/lib/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from '../crumple-zone/lib/jsm/loaders/GLTFLoader.js';import {MeshoptDecoder} from '../crumple-zone/lib/jsm/libs/meshopt_decoder.module.js';import {EXRLoader} from '../crumple-zone/lib/jsm/loaders/EXRLoader.js';
+const q=new URLSearchParams(location.search),dir=q.get('dir')||'../crumple-zone/assets/cars/',list=q.get('cars').split(','),TW=+q.get('tw')||320,TH=+q.get('th')||190,cols=+q.get('cols')||6,wire=q.get('wire');
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(TW,TH);R.toneMapping=THREE.ACESFilmicToneMapping;
+const out=document.createElement('canvas');out.width=TW*cols;out.height=(TH+22)*Math.ceil(list.length/cols);document.body.appendChild(out);const g=out.getContext('2d');g.fillStyle='#16181c';g.fillRect(0,0,out.width,out.height);
+const env=await new EXRLoader().loadAsync('../crumple-zone/assets/hdri/city.exr');env.mapping=THREE.EquirectangularReflectionMapping;const pm=new THREE.PMREMGenerator(R);const envT=pm.fromEquirectangular(env).texture;
+const L=new GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);window.stats={};
+for(let i=0;i<list.length;i++){const id=list[i];const S=new THREE.Scene();S.environment=envT;S.background=new THREE.Color(0x2a2e36);
+ const sun=new THREE.DirectionalLight(0xffffff,2);sun.position.set(3,6,4);S.add(sun);
+ try{const gl=await L.loadAsync(dir+id+(q.get('ext')||'.json'));const o=gl.scene;o.traverse(m=>{if(m.isMesh&&/Sombra/.test(m.name+(m.parent?.name||'')))m.visible=false;if(q.get('hideopt')&&/^(opt_|decal)/.test(m.name+'|'+(m.parent?.name||'')))m.visible=false;if(q.get('hideopt')&&/^(opt_|decal)/.test(m.parent?.name||''))m.visible=false;if(m.isMesh&&wire){m.material=new THREE.MeshBasicMaterial({wireframe:true,color:0x9fd0ff})}});
+  const bb=new THREE.Box3().setFromObject(o),c=bb.getCenter(new THREE.Vector3()),sz=bb.getSize(new THREE.Vector3());o.position.sub(c);S.add(o);
+  let v=0,dc=0;o.traverse(m=>{if(m.isMesh&&m.visible){dc++;v+=m.geometry.attributes.position.count}});window.stats[id]={v,dc};
+  const r=Math.max(sz.x,sz.z)*.62+sz.y*.3;const cam=new THREE.PerspectiveCamera(30,TW/TH,r*.01,r*20);cam.position.set(r*1.5,r*.8,r*1.9);cam.lookAt(0,-sz.y*.05,0);R.render(S,cam);
+ }catch(e){window.stats[id]={err:String(e)}}
+ const x=(i%cols)*TW,y=Math.floor(i/cols)*(TH+22);g.drawImage(R.domElement,x,y+22);g.fillStyle='#e8e8e8';g.font='bold 14px sans-serif';const st=window.stats[id];g.fillText(id+(st&&st.v?'  '+(st.v/1000).toFixed(1)+'k verts, '+st.dc+' parts':' ERR'),x+6,y+16);}
+window.done=1;
+</script></body></html>

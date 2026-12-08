@@ -1,0 +1,402 @@
+{
+ "dz_asti": {
+  "verts": 18706,
+  "vertsSource": 20914,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1644830
+ },
+ "dz_cheetah": {
+  "verts": 18228,
+  "vertsSource": 21043,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1995724
+ },
+ "dz_compact": {
+  "verts": 14919,
+  "vertsSource": 14919,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1972699
+ },
+ "dz_conquer": {
+  "verts": 17149,
+  "vertsSource": 19004,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1999125
+ },
+ "dz_duke": {
+  "verts": 16006,
+  "vertsSource": 16006,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1948464
+ },
+ "dz_fairlt": {
+  "verts": 17250,
+  "vertsSource": 17720,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1542198
+ },
+ "dz_fairsw": {
+  "verts": 16774,
+  "vertsSource": 17387,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1952660
+ },
+ "dz_hazer": {
+  "verts": 18008,
+  "vertsSource": 23058,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2063838
+ },
+ "dz_hotrod": {
+  "verts": 15952,
+  "vertsSource": 15952,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1976451
+ },
+ "dz_illinois": {
+  "verts": 17301,
+  "vertsSource": 18275,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1980296
+ },
+ "dz_kiri10": {
+  "verts": 12032,
+  "vertsSource": 12032,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1894219
+ },
+ "dz_kiri86": {
+  "verts": 18714,
+  "vertsSource": 18714,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1921250
+ },
+ "dz_kiri94": {
+  "verts": 13257,
+  "vertsSource": 13257,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1880131
+ },
+ "dz_lct07": {
+  "verts": 15016,
+  "vertsSource": 15016,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1944375
+ },
+ "dz_lct95": {
+  "verts": 17434,
+  "vertsSource": 18149,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2026020
+ },
+ "dz_lightbody": {
+  "verts": 22847,
+  "vertsSource": 34253,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1856430
+ },
+ "dz_milano": {
+  "verts": 15866,
+  "vertsSource": 15866,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1979727
+ },
+ "dz_phoenix": {
+  "verts": 18860,
+  "vertsSource": 22417,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2070474
+ },
+ "dz_saba": {
+  "verts": 18897,
+  "vertsSource": 21729,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2089948
+ },
+ "dz_shvan": {
+  "verts": 16759,
+  "vertsSource": 19337,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1956643
+ },
+ "dz_sigil": {
+  "verts": 15292,
+  "vertsSource": 15292,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1980402
+ },
+ "dz_thunder": {
+  "verts": 17181,
+  "vertsSource": 17181,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1981439
+ },
+ "dz_tiara": {
+  "verts": 18798,
+  "vertsSource": 18798,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2031920
+ },
+ "dz_urban": {
+  "verts": 17231,
+  "vertsSource": 17231,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1709559
+ },
+ "m_goblin": {
+  "verts": 54114,
+  "vertsSource": 59927,
+  "draws": 10,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1308945
+ },
+ "m_mmc": {
+  "verts": 47581,
+  "vertsSource": 50226,
+  "draws": 37,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1364182
+ },
+ "dz_ace": {
+  "verts": 17419,
+  "vertsSource": 17419,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2020784
+ },
+ "dz_apx": {
+  "verts": 17654,
+  "vertsSource": 17654,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2398629
+ },
+ "dz_bokaroo": {
+  "verts": 19120,
+  "vertsSource": 27573,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2221652
+ },
+ "dz_doutrive": {
+  "verts": 17345,
+  "vertsSource": 22800,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2470640
+ },
+ "dz_duntov": {
+  "verts": 17066,
+  "vertsSource": 17066,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2492784
+ },
+ "dz_eugene": {
+  "verts": 18567,
+  "vertsSource": 27483,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2123543
+ },
+ "dz_exterminator": {
+  "verts": 13128,
+  "vertsSource": 13128,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2348558
+ },
+ "dz_gallo": {
+  "verts": 18496,
+  "vertsSource": 20013,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2443244
+ },
+ "dz_lasley": {
+  "verts": 18070,
+  "vertsSource": 18755,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2070866
+ },
+ "dz_libeccio": {
+  "verts": 13737,
+  "vertsSource": 13737,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2358105
+ },
+ "dz_flatbed": {
+  "verts": 17475,
+  "vertsSource": 22842,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2482196
+ },
+ "dz_towtruck": {
+  "verts": 17587,
+  "vertsSource": 24283,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2547581
+ },
+ "dz_lolita": {
+  "verts": 13024,
+  "vertsSource": 13024,
+  "draws": 13,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2463833
+ },
+ "dz_maureen": {
+  "verts": 14203,
+  "vertsSource": 14203,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2005361
+ },
+ "dz_md84": {
+  "verts": 17530,
+  "vertsSource": 19947,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2537465
+ },
+ "dz_negotiator": {
+  "verts": 16793,
+  "vertsSource": 18055,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2404943
+ },
+ "dz_nfr": {
+  "verts": 15161,
+  "vertsSource": 15161,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2427998
+ },
+ "dz_palomino": {
+  "verts": 14747,
+  "vertsSource": 14747,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2371438
+ },
+ "dz_rancher": {
+  "verts": 17542,
+  "vertsSource": 17542,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2197385
+ },
+ "dz_roadster": {
+  "verts": 16100,
+  "vertsSource": 16100,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 1879139
+ },
+ "dz_traveller": {
+  "verts": 17353,
+  "vertsSource": 23476,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2529769
+ },
+ "dz_tozzo": {
+  "verts": 18039,
+  "vertsSource": 18039,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2440399
+ },
+ "dz_trinity": {
+  "verts": 17226,
+  "vertsSource": 17591,
+  "draws": 12,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2429937
+ },
+ "dz_urban10": {
+  "verts": 14277,
+  "vertsSource": 14277,
+  "draws": 11,
+  "wheelPiecesMerged": 0,
+  "panelSplits": 0,
+  "bytes": 2346331
+ }
+}
